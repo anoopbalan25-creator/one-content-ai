@@ -1,0 +1,2 @@
+import { ArrowRight } from 'lucide-react'; import { Reveal } from './Reveal'
+export function FinalCTA({onWorkspace}:{onWorkspace:()=>void}){return <section className="section"><Reveal className="final"><p className="kicker">READY WHEN YOU ARE</p><h2>Know what your audience <em>wants next.</em></h2><p>Turn audience signals and memory into better content decisions.</p><button className="primary" onClick={onWorkspace}>Open Workspace <ArrowRight size={17}/></button></Reveal></section>}

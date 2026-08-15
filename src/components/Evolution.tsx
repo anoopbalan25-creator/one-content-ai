@@ -1,0 +1,3 @@
+import { ArrowDown } from 'lucide-react'; import { Reveal } from './Reveal'
+const stages=[['Signal','A question, pattern or request surfaces.'],['Memory','The context is retained for future decisions.'],['Pattern','Signals become a reliable point of view.'],['Recommendation','The right content direction becomes clear.']]
+export function Evolution(){return <section id="evolution" className="section evolution"><Reveal><p className="kicker">AUDIENCE EVOLUTION</p><h2>Every signal <em>makes you smarter.</em></h2></Reveal><div className="timeline">{stages.map(([name,copy],i)=><Reveal className="timeline-item" delay={i*.1} key={name}><div className="timeline-dot">0{i+1}</div><h3>{name}</h3><p>{copy}</p>{i<3&&<ArrowDown className="down"/>}</Reveal>)}</div></section>}

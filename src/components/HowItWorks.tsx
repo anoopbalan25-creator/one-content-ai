@@ -1,0 +1,5 @@
+import type { ElementType } from 'react'
+import { Ear, Brain, ScanSearch, Lightbulb } from 'lucide-react'
+import { Reveal } from './Reveal'
+const steps: [string,string,string,ElementType][]=[['01','Listen','Capture the questions, comments and signals your audience leaves behind.',Ear],['02','Remember','Keep useful context alive, so every decision compounds.',Brain],['03','Understand','Connect the dots between intent, segments and performance.',ScanSearch],['04','Recommend','Turn audience intelligence into your next best direction.',Lightbulb]]
+export function HowItWorks(){return <section id="how-it-works" className="section"><Reveal><p className="kicker">HOW IT WORKS</p><h2>From signal to <em>clear direction.</em></h2><p className="lead">A thoughtful system for understanding what matters now — and what will matter next.</p></Reveal><div className="steps">{steps.map(([number,title,copy,Icon],i)=>{const I=Icon as ElementType;return <Reveal className="step" delay={i*.08} key={number as string}><span>{number}</span><I/><h3>{title}</h3><p>{copy}</p></Reveal>})}</div></section>}

@@ -1,0 +1,5 @@
+import type { ElementType } from 'react'
+import { ChartNoAxesCombined, Database, Lightbulb, History, Radio, ListChecks } from 'lucide-react'
+import { Reveal } from './Reveal'
+const features: [string,string,ElementType][]=[['Audience Intelligence','See what people are asking for.',ChartNoAxesCombined],['Persistent Memory','Keep high-value context within reach.',Database],['Content Recommendations','Move from signal to next action.',Lightbulb],['Historical Context','Ground decisions in what came before.',History],['Audience Signals','Collect insight across every conversation.',Radio],['Decision History','Understand how your point of view evolved.',ListChecks]]
+export function Features(){return <section id="features" className="section"><Reveal><p className="kicker">PRODUCT FEATURES</p><h2>Intelligence built for <em>better judgment.</em></h2></Reveal><div className="feature-grid">{features.map(([t,c,Icon],i)=>{const I=Icon as ElementType;return <Reveal className="feature" delay={i*.05} key={t as string}><I/><h3>{t}</h3><p>{c}</p></Reveal>})}</div></section>}
